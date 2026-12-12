@@ -1,0 +1,9 @@
+{
+  "eve_host": "EVE_NG_IP",
+  "eve_ssh_user": "CHANGE_ME",
+  "eve_ssh_password": "CHANGE_ME",
+  "lab": "",
+  "device_username": "CHANGE_ME",
+  "device_password": "CHANGE_ME",
+  "device_enable_secret": "CHANGE_ME"
+}
